@@ -30,6 +30,18 @@ The goal is to turn fragmented coursework into a reusable, searchable, and portf
 
 ## Featured Materials
 
+### Statistics revision path
+
+For statistical inference and regression, these notes provide a starting point:
+
+1. [Standard errors, hypothesis tests and confidence intervals](./Statistics/inferential%201.md) — formulas and a worked one-sample t-test example.
+2. [Understanding p-values](./Statistics/%E4%BB%80%E4%B9%88%E6%98%AF%20P%20%E5%80%BC%EF%BC%88p%20value%29.md) — interpretation, an exact coin-toss example, and reporting guidance.
+3. [Categorical predictors](./Statistics/categorical%20predictors.md) — dummy coding, reference groups and interpreting coefficients.
+
+<!-- AI-assisted documentation maintenance: existing notes linked and paths verified. -->
+
+### Other featured materials
+
 - [Gradient Descent Visual Simulator](./Machine%20Learning/gradient%20descent/梯度下降可视化模拟器.html)
 - [Time-Frequency Analysis Notes](./Speech%20Analysis/Time-Frequency%20Analysis.md)
 - [Spectrogram Visualization Tool](./Speech%20Analysis/spectrogram%20可视化工具.html)
